@@ -51,7 +51,7 @@ kubectl get pods -n howso -l app.kubernetes.io/instance=argo-workflows
 
 ### Enable Workflows in Howso Platform
 
-Take a look at the [workflow configuration](./manifests/howso-platform.yaml) for the Howso Platform, which enables the workflow feature. Update your existing Howso Platform installation to enable workflows:
+Take a look at the [workflow configuration](./manifests/howso-platform.yaml) for the Howso Platform. The workflow feature and the jobs sub-feature are enabled. Update your existing Howso Platform installation to enable workflows:
 
 ```sh
 helm upgrade howso-platform oci://registry.how.so/howso-platform/stable/howso-platform \
